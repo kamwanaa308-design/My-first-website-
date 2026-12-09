@@ -1,0 +1,64 @@
+body {/* General styling */
+    background-color: #f0f4f8;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+/* Navigation bar */
+nav {
+    background-color: #222;
+    padding: 20px;
+    text-align: center;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li {
+    display: inline;
+    margin: 15px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Sections */
+section {
+    background-color: white;
+    margin: 25px;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+/* Headings */
+h1 {
+    color: #0077b6;
+    text-align: center;
+}
+
+h2, h3, h4 {
+    color: #023e8a;
+}
+
+/* Image */
+img {
+    width: 250px;
+    border-radius: 15px;
+    display: block;
+    margin: 20px auto;
+}
+
+/* Hobbies */
+li {
+    padding: 5px;
+}
+  
+}
